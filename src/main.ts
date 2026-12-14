@@ -50,7 +50,9 @@ function render(): void {
         </span>`;
       btn.querySelectorAll(".label").forEach((el) => (el.textContent = card.label));
       btn.querySelector(".hint")!.textContent = empty ? "no clue for this song" : "tap to reveal";
-      btn.querySelector(".value")!.textContent = card.value ?? "";
+      const valueEl = btn.querySelector(".value")!;
+      valueEl.textContent = hasValue(card) ? card.value! : "—";
+      if ((card.value ?? "").length > 18) valueEl.classList.add("long");
       btn.addEventListener("click", () => {
         revealed[i] = true;
         render();

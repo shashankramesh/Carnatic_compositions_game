@@ -9,11 +9,15 @@ export interface Composition {
   mudra?: string | null;
   /** Optional: kriti, varnam, etc. */
   category?: string;
-  /** A missing or null clue means there's no word for that section yet. */
+  /**
+   * Lyric (sahityam) clues, shown hardest first. Clue 1 is from the charanam,
+   * clue 2 from the anupallavi and clue 3 from the pallavi. Missing or null
+   * means there's no word for it yet.
+   */
   clues?: {
-    pallavi?: string | null;
-    anupallavi?: string | null;
-    charanam?: string | null;
+    sahityam1?: string | null;
+    sahityam2?: string | null;
+    sahityam3?: string | null;
   };
   difficulty?: 1 | 2 | 3;
   sources?: string[];
@@ -21,7 +25,7 @@ export interface Composition {
   review?: string[];
 }
 
-export type CardKind = "tala" | "raga" | "composer" | "mudra" | "charanam" | "anupallavi" | "pallavi";
+export type CardKind = "tala" | "raga" | "composer" | "mudra" | "sahityam1" | "sahityam2" | "sahityam3";
 
 export interface Card {
   kind: CardKind;

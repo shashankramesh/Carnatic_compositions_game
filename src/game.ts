@@ -72,7 +72,10 @@ export function localStorageDeck(key = "carnatic-play-deck"): DeckStore {
   };
 }
 
-/** Returns a list of problems with the dataset; empty means it's valid. */
+/**
+ * Returns a list of problems with the dataset; empty means it's valid.
+ * Clue text is not checked: it is shown exactly as written, swara phrases included.
+ */
 export function validate(songs: Composition[]): string[] {
   const errors: string[] = [];
   const seen = new Set<string>();
@@ -83,15 +86,6 @@ export function validate(songs: Composition[]): string[] {
     }
     if (seen.has(s.id)) errors.push(`${where}: duplicate id`);
     seen.add(s.id);
-    for (const [section, word] of Object.entries(s.clues ?? {})) {
-      if (word && word.trim().split(/\s+/).length > 3)
-        errors.push(`${where}: ${section} clue is more than 3 words`);
-    }
-    const squash = (t: string) => t.toLowerCase().replace(/\s+/g, "");
-    for (const [key, word] of Object.entries(s.clues ?? {})) {
-      if (word && squash(s.title).includes(squash(word)))
-        errors.push(`${where}: ${key} clue appears in the title`);
-    }
   }
   return errors;
 }

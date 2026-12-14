@@ -21,3 +21,9 @@ Then open the address it prints (usually http://localhost:5173).
 
 Songs live in `src/data/compositions.json`. `npm test` checks the dataset (id, title, raga and tala present,
 unique ids) and the game logic.
+
+## Publish on GitHub Pages
+
+`.github/workflows/deploy.yml` builds and publishes the site on every push to `main`.
+In the repo's Settings → Pages, set **Source** to **GitHub Actions**. The site will be at
+`https://<your-username>.github.io/Carnatic_compositions_game/`.

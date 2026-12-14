@@ -5,7 +5,7 @@ import type { Composition } from "./types";
 
 const song: Composition = {
   id: "x", title: "Test Song", raga: "Kalyani", tala: "Adi", composer: "Tyagaraja",
-  mudra: "tyAgarAja", clues: { pallavi: "word", anupallavi: null },
+  mudra: "tyAgarAja", clues: { sahityam3: "word", sahityam2: null },
 };
 
 const memStore = (): DeckStore & { ids: string[] | null } => ({
