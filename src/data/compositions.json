@@ -1,0 +1,1106 @@
+[
+  {
+    "id": "ninnu-kori-mohanam",
+    "title": "Ninnu Kori",
+    "category": "Varnam",
+    "raga": "Mohanam",
+    "tala": "Adi",
+    "composer": "Ramanathapuram (Poochi) Srinivasa Iyengar",
+    "mudra": "srInivAsa",
+    "clues": {
+      "sahityam1": "lokanayaka",
+      "sahityam2": "nikhila",
+      "sahityam3": "S R G R G P G P D, P,,,"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/ninnukori.htm"
+    ]
+  },
+  {
+    "id": "sami-ninne-shankarabharanam",
+    "title": "Sami Ninne",
+    "category": "Varnam",
+    "raga": "Shankarabharanam",
+    "tala": "Adi",
+    "composer": "Veena Kuppayyar",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "Neerajakshi (Charanam)",
+      "sahityam2": "S R N S D N S",
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/samininne.htm"
+    ]
+  },
+  {
+    "id": "ninnu-kori-vasanta",
+    "title": "Ninnu Kori",
+    "category": "Varnam",
+    "raga": "Vasanta",
+    "tala": "Adi",
+    "composer": "Tachur Singaracharyulu",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "pannaga shayana",
+      "sahityam2": "M D N S R N S",
+      "sahityam3": "D,,, N, S D N S"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/Ninnukori-Vasantha-Varnam.htm"
+    ]
+  },
+  {
+    "id": "evvari-bodhana-abhogi",
+    "title": "Evvari Bodhana",
+    "category": "Varnam",
+    "raga": "Abhogi",
+    "tala": "Adi",
+    "composer": "Patnam Subramanya Iyer",
+    "mudra": "varada vEnkaTEsha",
+    "clues": {
+      "sahityam1": "sri venkatesa",
+      "sahityam2": "Maruba",
+      "sahityam3": "D S D M G R G M"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/evvaribodhana.htm"
+    ],
+    "review": [
+      "mudra from memory",
+      "sahityam clues missing"
+    ]
+  },
+  {
+    "id": "vanajakshiro-kalyani",
+    "title": "Vanajakshiro",
+    "category": "Varnam",
+    "raga": "Kalyani",
+    "tala": "Adi",
+    "composer": "Ramanathapuram (Poochi) Srinivasa Iyengar",
+    "mudra": "srInivAsa",
+    "clues": {
+      "sahityam1": "soundara rajuni",
+      "sahityam2": "S R S P, M D, P",
+      "sahityam3": "vanajakshi"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/Vanajakshiro.htm"
+    ]
+  },
+  {
+    "id": "sami-ninne-pantuvarali",
+    "title": "Sami Ninne",
+    "category": "Varnam",
+    "raga": "Pantuvarali",
+    "tala": "Adi",
+    "composer": null,
+    "mudra": null,
+    "clues": {
+      "sahityam1": "chalamela",
+      "sahityam2": "bhoomi",
+      "sahityam3": "D, N P D M P D"
+    },
+    "sources": []
+  },
+  {
+    "id": "era-napai-todi",
+    "title": "Era Napai",
+    "category": "Varnam",
+    "raga": "Todi",
+    "tala": "Adi",
+    "composer": "Patnam Subramanya Iyer",
+    "mudra": "varada vEnkaTEsha",
+    "clues": {
+      "sahityam1": "intha chouka",
+      "sahityam2": "sre venkatesa",
+      "sahityam3": "Era napai"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/era-napai-thodi-adi-varnam.htm"
+    ]
+  },
+  {
+    "id": "sarasuda-saveri",
+    "title": "Sarasuda Ninne",
+    "category": "Varnam",
+    "raga": "Saveri",
+    "tala": "Adi",
+    "composer": "Kothavasal Venkatarama Iyer",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "Ninne kori",
+      "sahityam2": "sre venkatesa",
+      "sahityam3": "S R S N D N S, N R N D"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/sarasuda.htm"
+    ],
+    "review": [
+      "mudra unknown",
+      "sahityam clues missing"
+    ]
+  },
+  {
+    "id": "taruni-ninnu-kambhoji",
+    "title": "Taruni Ninnu",
+    "category": "Varnam",
+    "raga": "Kambhoji",
+    "tala": "Adi",
+    "composer": "Violin Ponnuswamy",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "jagadeesha",
+      "sahityam2": "N P D S, S P D S R, R",
+      "sahityam3": "Tharuni"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/tharuni-ninnu-kambodhi.htm"
+    ],
+    "review": [
+      "mudra unknown",
+      "sahityam clues missing"
+    ]
+  },
+  {
+    "id": "jalajaksha-hamsadhwani",
+    "title": "Jalajaksha",
+    "category": "Varnam",
+    "raga": "Hamsadhwani",
+    "tala": "Adi",
+    "composer": "Manambuchavadi Venkatasubbaiyer",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "sri venkatesa",
+      "sahityam2": "N,, P,, G,,, R, S, N, P,,",
+      "sahityam3": "jalajaksha"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/jalajakshi.htm"
+    ]
+  },
+  {
+    "id": "karunimpa-sahana",
+    "title": "Karunimpa",
+    "category": "Varnam",
+    "raga": "Sahana",
+    "tala": "Adi",
+    "composer": "Tiruvottriyur Tyagayya",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "Shree venugopala",
+      "sahityam2": "P D M P G M R G M",
+      "sahityam3": "krupa judu"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/karunimpa-sahana-adi-varnam.htm"
+    ]
+  },
+  {
+    "id": "chalamela-nattakurinji",
+    "title": "Chalamela",
+    "category": "Varnam",
+    "raga": "Nattakurinji",
+    "tala": "Adi",
+    "composer": null,
+    "mudra": null,
+    "clues": {
+      "sahityam1": "chakkani",
+      "sahityam2": "brova",
+      "sahityam3": "N,, S,, N R S N D N S D N P"
+    }
+  },
+  {
+    "id": "sarasijanabha-kambhoji",
+    "title": "Sarasijanabha",
+    "category": "Ata Varnam",
+    "raga": "Kambhoji",
+    "tala": "Khanda Jati Ata",
+    "composer": "Vadivelu",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "samayamura",
+      "sahityam2": "sakala loka",
+      "sahityam3": "null"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/sarasijanabha-ata-kambhoji.htm"
+    ]
+  },
+  {
+    "id": "vanajaksha-ritigowla",
+    "title": "Vanajaksha",
+    "category": "Ata Varnam",
+    "raga": "Ritigowla",
+    "tala": "Khanda Jati Ata",
+    "composer": "Veena Kuppayyar",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "Manasijuni",
+      "sahityam2": "P, D P M G M, P M G R",
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/vanajaksha-ata-reethigowla.htm"
+    ]
+  },
+  {
+    "id": "vanajaksha-kalyani",
+    "title": "Vanajaksha",
+    "category": "Ata Varnam",
+    "raga": "Kalyani",
+    "tala": "Khanda Jati Ata",
+    "composer": "Pallavi Gopala Iyer",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "Chiru navvu",
+      "sahityam2": "M,, G P M, P D G M P",
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/vanajaksha-ata-kalyani.htm"
+    ]
+  },
+  {
+    "id": "viriboni-bhairavi",
+    "title": "Viriboni",
+    "category": "Ata Varnam",
+    "raga": "Bhairavi",
+    "tala": "Ata",
+    "composer": "Pacchimiriyam Adiyappayya",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "ninne kori",
+      "sahityam2": "sarasuda",
+      "sahityam3": "G G R S R S N N D N S R"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/varnams/Viriboni.pdf"
+    ]
+  },
+  {
+    "id": "mayateeta-swaroopini",
+    "title": "Mayateeta Swaroopini",
+    "category": "Kriti",
+    "raga": "Mayamalavagowla",
+    "tala": "Rupaka",
+    "composer": "Ponnaiah Pillai",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "nannu brova",
+      "sahityam2": "sundari",
+      "sahityam3": "swaroopini"
+    },
+    "sources": []
+  },
+  {
+    "id": "deva-deva-kalayamithe",
+    "title": "Deva Deva Kalayamithe",
+    "category": "Kriti",
+    "raga": "Mayamalavagowla",
+    "tala": "Rupaka",
+    "composer": "Swati Tirunal",
+    "mudra": "padmanAbha",
+    "clues": {
+      "sahityam1": "bhuvana",
+      "sahityam2": "nibhajela",
+      "sahityam3": "kalayamithe"
+    }
+  },
+  {
+    "id": "bantu-reeti-koluvu",
+    "title": "Bantu Reeti Koluvu",
+    "category": "Kriti",
+    "raga": "Hamsanadam",
+    "tala": "Desadi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "kancukamu",
+      "sahityam2": "iyyavayya",
+      "sahityam3": "koluvu"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/bantureethi.htm"
+    ]
+  },
+  {
+    "id": "gajananayutham",
+    "title": "Gajananayutham",
+    "category": "Kriti",
+    "raga": "Chakravakam",
+    "tala": "Adi",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": "bhajami",
+      "sahityam2": "null",
+      "sahityam3": "gaNEshvaram"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/gajananayutham.htm"
+    ]
+  },
+  {
+    "id": "vatapi-ganapatim",
+    "title": "Vatapi Ganapatim",
+    "category": "Kriti",
+    "raga": "Hamsadhwani",
+    "tala": "Adi",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": "kumbha",
+      "sahityam2": "bhUtAdi",
+      "sahityam3": "vAraNAsyam"
+    },
+    "sources": [],
+    "review": []
+  },
+  {
+    "id": "manasa-etulo",
+    "title": "Manasa Etulo",
+    "category": "Kriti",
+    "raga": "Malayamarutam",
+    "tala": "Rupaka",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "naamanavini",
+      "sahityam2": "dinakarakula",
+      "sahityam3": "manavini"
+    },
+    "sources": []
+  },
+  {
+    "id": "mari-vere-latangi",
+    "title": "Mari Vere",
+    "category": "Kriti",
+    "raga": "Latangi",
+    "tala": "Adi",
+    "composer": "Patnam Subramanya Iyer",
+    "clues": {
+      "sahityam1": "ramayya",
+      "sahityam2": "manasara",
+      "sahityam3": "dikkevvaru"
+    },
+    "sources": []
+  },
+  {
+    "id": "jagadananda-karaka",
+    "title": "Jagadananda Karaka",
+    "category": "Kriti (Pancharatna)",
+    "raga": "Natta",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "govinda",
+      "sahityam2": "gaganAdhipa",
+      "sahityam3": "jAnakI"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/jagadananda-new.htm"
+    ],
+    "review": []
+  },
+  {
+    "id": "duduku-gala",
+    "title": "Duduku Gala",
+    "category": "Kriti (Pancharatna)",
+    "raga": "Gowla",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "madamtsara",
+      "sahityam2": "durviSayA",
+      "sahityam3": "koduku brochura"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/dudukugala-new.htm"
+    ]
+  },
+  {
+    "id": "sadhinchane",
+    "title": "Sadhinchane",
+    "category": "Kriti (Pancharatna)",
+    "raga": "Arabhi",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "samayAniki",
+      "sahityam2": "sanmArga",
+      "sahityam3": "manasA"
+    },
+    "sources": [],
+    "review": []
+  },
+  {
+    "id": "kana-kana-ruchira",
+    "title": "Kana Kana Ruchira",
+    "category": "Kriti (Pancharatna)",
+    "raga": "Varali",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "mahima",
+      "sahityam2": "dina dina",
+      "sahityam3": "vasana"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kanakanaruchira-new.htm"
+    ],
+    "review": []
+  },
+  {
+    "id": "endaro-mahanubhavulu",
+    "title": "Endaro Mahanubhavulu",
+    "category": "Kriti (Pancharatna)",
+    "raga": "Sri",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "sAma",
+      "sahityam2": "ramabhaktudaina",
+      "sahityam3": "andariki"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/endaromahanubhavulu-new.htm"
+    ],
+    "review": []
+  },
+  {
+    "id": "kamalambike-todi",
+    "title": "Kamalambike (Dhyana)",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Todi",
+    "tala": "Rupaka",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": "caNDikE"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambike.htm"
+    ]
+  },
+  {
+    "id": "kamalamba-samrakshatu",
+    "title": "Kamalamba Samrakshatu",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Anandabhairavi",
+    "tala": "Misra Chapu",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambasamrakshatu.htm"
+    ],
+    "review": [
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "kamalambam-bhajare",
+    "title": "Kamalambam Bhajare",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Kalyani",
+    "tala": "Adi",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": "kalpita"
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambambhajare.htm"
+    ],
+    "review": [
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "sri-kamalambikaya-katakshitoham",
+    "title": "Sri Kamalambikaya Katakshitoham",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Shankarabharanam",
+    "tala": "Rupaka",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/srikamalambikaya-shankarabharanam.htm"
+    ],
+    "review": [
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "kamalambikayai",
+    "title": "Kamalambikayai",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Kambhoji",
+    "tala": "Khanda Ata",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambikayai-kambodhi.htm"
+    ],
+    "review": [
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "sri-kamalambikayah-param",
+    "title": "Sri Kamalambikayah Param Nahire",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Bhairavi",
+    "tala": "Misra Jhampa",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambikayah-bhairavi.htm"
+    ],
+    "review": [
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "kamalambikayastava",
+    "title": "Kamalambikayastava Bhaktoham",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Punnagavarali",
+    "tala": "Tisra Eka",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambikayastava-punnaga.htm"
+    ],
+    "review": [
+      "tala: shivkumar.org says Tisra Eka, other sources say Rupaka",
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "sri-kamalambikayam",
+    "title": "Sri Kamalambikayam Bhaktim Karomi",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Sahana",
+    "tala": "Tisra Triputa",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambikayam-sahana.htm"
+    ],
+    "review": [
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "sri-kamalambike-avava",
+    "title": "Sri Kamalambike Avava",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Ghanta",
+    "tala": "Adi",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/srikamalambike-avava-ghanta.htm"
+    ],
+    "review": [
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "sri-kamalamba-jayati",
+    "title": "Sri Kamalamba Jayati",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Ahiri",
+    "tala": "Adi",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalamba-jayati-ahiri.htm"
+    ],
+    "review": [
+      "tala: shivkumar.org says Adi, other sources say Rupaka",
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "sri-kamalambike-shive",
+    "title": "Sri Kamalambike Shive (Mangalam)",
+    "category": "Kriti (Kamalamba Navavarana)",
+    "raga": "Sri",
+    "tala": "Khanda Eka",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": null,
+      "sahityam2": null,
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.shivkumar.org/music/kamalambike-shive-sriragam.htm"
+    ],
+    "review": [
+      "sahityam clue 3 missing",
+      "no anupallavi in most navavarana kritis; sahityam clue 1 missing"
+    ]
+  },
+  {
+    "id": "nagumomu-ganaleni",
+    "title": "Nagumomu Ganaleni",
+    "category": "Kriti",
+    "raga": "Abheri",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "khagarAju",
+      "sahityam2": "nagarAjadhara",
+      "sahityam3": "sri raghuvara"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1329.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "marugelara",
+    "title": "Marugelara",
+    "category": "Kriti",
+    "raga": "Jayantashri",
+    "tala": "Desadi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "natarangamuna",
+      "sahityam2": "carAcara",
+      "sahityam3": "rAghavA"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1024.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "samaja-vara-gamana",
+    "title": "Samaja Vara Gamana",
+    "category": "Kriti",
+    "raga": "Hindolam",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "muraLi",
+      "sahityam2": "vicakSaNa",
+      "sahityam3": "gama saduhre"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1036.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "rama-nannu-brovara",
+    "title": "Rama Nannu Brovara",
+    "category": "Kriti",
+    "raga": "Harikambhoji",
+    "tala": "Rupaka",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "meppulakai",
+      "sahityam2": "cimalO",
+      "sahityam3": "vEmakO"
+    },
+    "sources": [
+      "https://www.karnatik.com/c2757.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "ennaga-manasuku",
+    "title": "Ennaga Manasuku",
+    "category": "Kriti",
+    "raga": "Neelambari",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "dEhamElE",
+      "sahityam2": null,
+      "sahityam3": "pannagashAyi"
+    },
+    "sources": [
+      "https://www.karnatik.com/c2297.shtml"
+    ],
+    "review": [
+      "song has no anupallavi on karnATik"
+    ]
+  },
+  {
+    "id": "sobhillu-saptaswara",
+    "title": "Sobhillu Saptaswara",
+    "category": "Kriti",
+    "raga": "Jaganmohini",
+    "tala": "Rupaka",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "gAyatri",
+      "sahityam2": "nAbhi",
+      "sahityam3": "bhajimpave manasa"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1044.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "nanu-palimpa",
+    "title": "Nanu Palimpa",
+    "category": "Kriti",
+    "raga": "Mohanam",
+    "tala": "Adi",
+    "composer": "Tyagaraja",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "kOdaNDa",
+      "sahityam2": "marmamu",
+      "sahityam3": "prANanAtha"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1426.shtml"
+    ],
+    "review": [
+      "mudra not visible in the karnATik text (charanam cut short)"
+    ]
+  },
+  {
+    "id": "raghuvamsa-sudhambudhi",
+    "title": "Raghuvamsa Sudhambudhi",
+    "category": "Kriti",
+    "raga": "Kadanakutuhalam",
+    "tala": "Adi",
+    "composer": "Patnam Subramanya Iyer",
+    "mudra": "venkaTEsha",
+    "clues": {
+      "sahityam1": "jamadagnija",
+      "sahityam2": "mrgEndra",
+      "sahityam3": "rAjEshvara"
+    },
+    "sources": [
+      "https://www.karnatik.com/c4025.shtml"
+    ],
+    "review": [
+      "mudra on karnATik reads 'shrI venkaTEsha'; other entries use 'varada vEnkaTEsha'"
+    ]
+  },
+  {
+    "id": "brochevarevarura",
+    "title": "Brochevarevarura",
+    "category": "Kriti",
+    "raga": "Khamas",
+    "tala": "Adi",
+    "composer": "Mysore Vasudevachar",
+    "mudra": "vAsudEva",
+    "clues": {
+      "sahityam1": "karirAjuni",
+      "sahityam2": "caritamulu",
+      "sahityam3": "raghuvarA"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1305.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "bhavayami-gopalabalam",
+    "title": "Bhavayami Gopalabalam",
+    "category": "Kriti",
+    "raga": "Yamuna Kalyani",
+    "tala": "Khanda Chapu",
+    "composer": "Annamacharya",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "navanItam",
+      "sahityam2": null,
+      "sahityam3": "cintayEyam"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1602.shtml"
+    ],
+    "review": [
+      "song has no anupallavi on karnATik",
+      "mudra unclear (text names tiruvEnkaTAcala)"
+    ]
+  },
+  {
+    "id": "jagadoddharana",
+    "title": "Jagadoddharana",
+    "category": "Kriti",
+    "raga": "Kapi",
+    "tala": "Adi",
+    "composer": "Purandara Dasa",
+    "mudra": "purandara viThala",
+    "clues": {
+      "sahityam1": "mANikyana",
+      "sahityam2": "maganendu",
+      "sahityam3": "yashOde"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1279.shtml"
+    ],
+    "review": [
+      "karnATik lists the raga as dhanakApi or kApi"
+    ]
+  },
+  {
+    "id": "sri-subrahmanyaya-namaste",
+    "title": "Sri Subrahmanyaya Namaste",
+    "category": "Kriti",
+    "raga": "Kambhoji",
+    "tala": "Tisra Eka",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": "vijayavallI",
+      "sahityam2": "takSakAdi",
+      "sahityam3": "lAvaNyAya"
+    },
+    "sources": [
+      "https://www.karnatik.com/c5970.shtml"
+    ],
+    "review": [
+      "karnATik shows the tala as t/Eka; often sung in Rupaka"
+    ]
+  },
+  {
+    "id": "annapurne-visalakshi",
+    "title": "Annapurne Visalakshi",
+    "category": "Kriti",
+    "raga": "Sama",
+    "tala": "Adi",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": "pAyasAnna",
+      "sahityam2": "OmkAriNi",
+      "sahityam3": "kaTAkSi"
+    },
+    "sources": [
+      "https://www.karnatik.com/c5634.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "rangapura-vihara",
+    "title": "Rangapura Vihara",
+    "category": "Kriti",
+    "raga": "Brindavana Saranga",
+    "tala": "Rupaka",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": "paTTAbhirAma",
+      "sahityam2": "ramAntaranga",
+      "sahityam3": "raghuvIra"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1008.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "balagopala-palayasu",
+    "title": "Balagopala Palayasu Mam",
+    "category": "Kriti",
+    "raga": "Bhairavi",
+    "tala": "Adi",
+    "composer": "Muthuswami Dikshitar",
+    "mudra": "guruguha",
+    "clues": {
+      "sahityam1": "cANUra",
+      "sahityam2": "nIrada",
+      "sahityam3": "bhaktavatsala"
+    },
+    "sources": [
+      "https://www.karnatik.com/c5640.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "devi-brova-samayamide",
+    "title": "Devi Brova Samayamide",
+    "category": "Kriti",
+    "raga": "Chintamani",
+    "tala": "Adi",
+    "composer": "Syama Sastri",
+    "mudra": "shyAmakRSNa",
+    "clues": {
+      "sahityam1": "EkAmrEshvaruni",
+      "sahityam2": "shankari",
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.karnatik.com/c1421.shtml"
+    ],
+    "review": [
+      "pallavi is only the title words, so no sahityam clue 3"
+    ]
+  },
+  {
+    "id": "sarojadala-netri",
+    "title": "Sarojadala Netri",
+    "category": "Kriti",
+    "raga": "Shankarabharanam",
+    "tala": "Adi",
+    "composer": "Syama Sastri",
+    "mudra": "shyAmakRSNa",
+    "clues": {
+      "sahityam1": "dayAvati",
+      "sahityam2": "madhukaravENi",
+      "sahityam3": "himagiri"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1111.shtml"
+    ],
+    "review": []
+  },
+  {
+    "id": "ka-va-va",
+    "title": "Ka Va Va",
+    "category": "Kriti",
+    "raga": "Varali",
+    "tala": "Adi",
+    "composer": "Papanasam Sivan",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "karuNai mazhaiyE",
+      "sahityam2": "dEvAdi",
+      "sahityam3": "pazhani malai"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1124.shtml"
+    ],
+    "review": [
+      "mudra unknown"
+    ]
+  },
+  {
+    "id": "enna-tavam-seidanai",
+    "title": "Enna Tavam Seidanai",
+    "category": "Kriti",
+    "raga": "Kapi",
+    "tala": "Adi",
+    "composer": "Papanasam Sivan",
+    "mudra": null,
+    "clues": {
+      "sahityam1": "uralil",
+      "sahityam2": "shIrATTi",
+      "sahityam3": "parabrahmam"
+    },
+    "sources": [
+      "https://www.karnatik.com/c1007.shtml"
+    ],
+    "review": [
+      "mudra unknown"
+    ]
+  },
+  {
+    "id": "pibare-ramarasam",
+    "title": "Pibare Ramarasam",
+    "category": "Kriti",
+    "raga": "Yamuna Kalyani",
+    "tala": "Adi",
+    "composer": "Sadasiva Brahmendra",
+    "mudra": "paramahamsa",
+    "clues": {
+      "sahityam1": "pAshaNDam",
+      "sahityam2": null,
+      "sahityam3": "rasanE"
+    },
+    "sources": [
+      "https://www.karnatik.com/c2975.shtml"
+    ],
+    "review": [
+      "song has no anupallavi on karnATik",
+      "mudra from memory (text has paramahamsAshrama)"
+    ]
+  },
+  {
+    "id": "ni-daya-rada",
+    "title": "Ni Daya Rada",
+    "category": "Kriti",
+    "raga": "Vasantabhairavi",
+    "tala": "Rupaka",
+    "composer": "Tyagaraja",
+    "mudra": "tyAgarAja",
+    "clues": {
+      "sahityam1": "ina vamsha",
+      "sahityam2": "kalyANarAma",
+      "sahityam3": null
+    },
+    "sources": [
+      "https://www.karnatik.com/c2441.shtml"
+    ],
+    "review": [
+      "pallavi is only the title words, so no sahityam clue 3"
+    ]
+  }
+]

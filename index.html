@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>" />
+    <title>Carnatic Play: guess the composition</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Guess the composition</h1>
+      <p class="subtitle">Flip a card for a clue. Name the song with as few clues as you can.</p>
+    </header>
+    <main>
+      <div id="grid" class="grid" aria-live="polite"></div>
+      <p id="counter" class="counter"></p>
+      <section id="answer" class="answer" hidden></section>
+      <div class="actions">
+        <button id="show" class="btn primary" type="button">Show composition</button>
+        <button id="reset" class="btn" type="button">Reset</button>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
