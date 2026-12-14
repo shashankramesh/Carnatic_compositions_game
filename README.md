@@ -20,4 +20,4 @@ Then open the address it prints (usually http://localhost:5173).
 ## Data
 
 Songs live in `src/data/compositions.json`. `npm test` checks the dataset (id, title, raga and tala present,
-unique ids, clues of at most 3 words, no sahityam clue inside the title) and the game logic.
+unique ids) and the game logic.
